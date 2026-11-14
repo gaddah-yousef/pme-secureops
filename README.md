@@ -1,4 +1,20 @@
-# PME SecureOps V2
+<div align="center">
+
+# ☁️ PME SecureOps
+### Azure Cloud Security · Risk Scoring · Compliance · FinOps
+
+![Azure](https://img.shields.io/badge/Platform-Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Python](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)
+![Prototype](https://img.shields.io/badge/Status-Prototype-6B7280)
+
+**An SME-focused security assessment prototype with a local mock provider and a configurable Azure integration.**
+
+[Local demo](#demarrage-local) · [Components](#structure) · [Cybersecurity portfolio](https://github.com/gaddah-yousef/SOC-LAB/blob/main/docs/portfolio/github-projects.md)
+
+</div>
+
+---
+
 
 PME SecureOps V2 est une base de projet avancee pour une PME qui veut:
 
@@ -123,3 +139,11 @@ Vous ne vendez pas "un script d'audit". Vous vendez un cockpit de pilotage:
 - prediction de facture;
 - remediations tracees;
 - rapport de conformite exploitable.
+
+## 👤 Auteur et contexte
+
+**Yousef Gaddah** — Cybersécurité & Cloud Computing, ENIM – Mines Rabat.
+
+Ce dépôt est un **prototype pédagogique**. Le mode `mock` démontre les moteurs localement ; le mode Azure nécessite un environnement autorisé et des tests d'intégration séparés. Les suggestions de remédiation ne doivent pas être interprétées comme des actions SOAR exécutées automatiquement.
+
+[GitHub](https://github.com/gaddah-yousef) · [AWS Cloud Labs](https://github.com/gaddah-yousef/AWS_Projets) · [SOC-LAB](https://github.com/gaddah-yousef/SOC-LAB)
